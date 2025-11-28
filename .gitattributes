@@ -1,0 +1,4 @@
+04-CAPSTONE-MalariaDetection-CNN/cell_images.zip filter=lfs diff=lfs merge=lfs -text
+03-ELECTIVE-Project-DeepLearning-SVHN-Digit-Recognition/project-work/SVHN_single_grey1.h5 filter=lfs diff=lfs merge=lfs -text
+*.h5 filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
